@@ -1,0 +1,26 @@
+#include <stdio.h>
+int main()
+{
+    int n;
+
+    scanf("%d",&n);
+
+    printf("500 Notes = %d\n",n/500);
+    n=n%500;
+
+    printf("200 Notes = %d\n",n/200);
+    n=n%200;
+
+    printf("100 Notes = %d\n",n/100);
+    n=n%100;
+
+    printf("50 Notes = %d\n",n/50);
+    n=n%50;
+
+    printf("10 Notes = %d\n",n/10);
+    n=n%10;
+
+    printf("Remaining = %d",n);
+
+    return 0;
+}
