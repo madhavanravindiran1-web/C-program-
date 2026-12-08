@@ -1,0 +1,18 @@
+#include <stdio.h>
+int main()
+{
+    int m,d,h;
+
+    scanf("%d",&m);
+
+    d=m/1440;
+    m=m%1440;
+    h=m/60;
+    m=m%60;
+
+    printf("Days = %d\n",d);
+    printf("Hours = %d\n",h);
+    printf("Minutes = %d",m);
+
+    return 0;
+}
