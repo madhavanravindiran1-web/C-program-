@@ -1,0 +1,12 @@
+#include <stdio.h>
+int main()
+{
+    int c,s;
+
+    scanf("%d%d",&c,&s);
+
+    printf("Each student gets = %d\n",c/s);
+    printf("Remaining chocolates = %d",c%s);
+
+    return 0;
+}
