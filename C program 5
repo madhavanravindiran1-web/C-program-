@@ -1,0 +1,15 @@
+#include <stdio.h>
+int main()
+{
+    float l,b,r,area,peri;
+
+    scanf("%f%f%f",&l,&b,&r);
+
+    printf("Rectangle Area = %.2f\n",l*b);
+    printf("Rectangle Perimeter = %.2f\n",2*(l+b));
+
+    printf("Circle Area = %.2f\n",3.14*r*r);
+    printf("Circle Circumference = %.2f",2*3.14*r);
+
+    return 0;
+}
